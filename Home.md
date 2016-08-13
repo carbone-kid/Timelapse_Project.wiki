@@ -21,8 +21,8 @@ All this stuff could be bought from Chinese web stores and delivered to you by p
 
 Basically all you need to do to create a hardware part of the device is to connect wires and pins. In the WeMos board you will find a number of pins. Most of the pins are programmable and have a positive polarity. These are pins which are using in the project:
 
-D7 - IR led for controlling the camera
-D1 - The led which indicates that the wifi communication was established between the device and the wifi point;
-D6 - The led which indicates that the power is on and the software is working;
-D2, D4, D3, D5 - Pins to controll the stepper motor. This pins should be connected to the stepper motor driver board.
+D7. - IR led for controlling the camera
+D1. - The led which indicates that the wifi communication was established between the device and the wifi point;
+D6. - The led which indicates that the power is on and the software is working;
+D2, D4, D3, D5. - Pins to controll the stepper motor. This pins should be connected to the stepper motor driver board.
 
