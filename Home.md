@@ -27,4 +27,18 @@ Basically all you need to do to create a hardware part of the device is to conne
 - D6. - The led which indicates that the power is on and the software is working;
 - D2, D4, D3, D5. - Pins to controll the stepper motor. This pins should be connected to the stepper motor driver board.
 
-Programmatically these pins can be in 2 states: 1 or 0. Physically that will mean +3.5 volts DC or 0 volts. So to make a led glow we can simply connect the negative led output to the ground pin of the controller board and the positive led output to one of the output pins and set that pin to the state 1 in the program. The led will glow but the high current can damage it. That is why the resistor should be used. It limits current which is going through the led. The stepper motor is controlling the same way but to control stepper motor we need 4 pins. Also we need a stepper driver bord. A stepper motor controller energizes motor coils in specific order with direct or reverse polarity, this is what makes a motor shaft move.
+All leds should be connected to pins via resistor to limit current.
+To calculate a resistor value Ohm law could be used. Let's say we have a led and it can handle 20 mA current. Then:
+
+by the Ohm law V = I * R
+that means R = V / I
+3.5 / (20 / 1000) = 175 ohm
+
+It is not nessesary to use a resistor with the exact value. But the value should not be lower then calculated value because the lifetime of led will be reduced. And the value shold not be much higher because the led will be glowing dimmer.
+
+Also mind the polarity. Ground pins of the WeMos controller should be connected to the leds minus (cathode), and pins D1, D6 and D7 to the leds plus (anode).
+
+Most probably the way of connecting stepper motor driver board will be very straightforward. If not check the information about your driver in the internet. 
+2. It should have 4 input pins - this inputs should be connected to the pins D2, D4, D3, D5 of WeMos D1. 
+2. It should have 2 DC power supply inputs
+2. It should have 4 output contacts to be connected to the stepper motor.
