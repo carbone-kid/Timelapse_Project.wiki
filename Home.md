@@ -39,6 +39,7 @@ It is not nessesary to use a resistor with the exact value. But the value should
 Also mind the polarity. Ground pins of the WeMos controller should be connected to the leds minus (cathode), and pins D1, D6 and D7 to the leds plus (anode).
 
 Most probably the way of connecting stepper motor driver board will be very straightforward. If not check the information about your driver in the internet. 
+
 1. It should have 4 input pins - this inputs should be connected to the pins D2, D4, D3, D5 of WeMos D1. 
 1. It should have 2 DC power supply inputs
 1. It should have 4 output contacts to be connected to the stepper motor.
