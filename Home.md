@@ -43,3 +43,18 @@ Most probably the way of connecting stepper motor driver board will be very stra
 1. It should have 4 input pins - this inputs should be connected to the pins D2, D4, D3, D5 of WeMos D1. 
 1. It should have 2 DC power supply inputs
 1. It should have 4 output contacts to be connected to the stepper motor.
+
+After everything wired together you need to install a software to WeMos D1 board. 
+
+1. To do that Platformio should be installed to your computer. Install Platformio from the official cite. You will find the installation manual there. 
+1. Download the source coude for Timelapse project from this repository and unpack it somewhere.
+1. Enable WiFi spot on your mobile phone.
+1. Open the file timelapse.ino in your favorite code editor and find these two lines of code:
+const char *SSID     = "phone_wifi_spot_name";
+const char *PASSWORD = "wifi_password";
+Change the values to the name and password of your WiFi spot.
+1. Connect WeMos D1 to your computer using USB cable.
+1. Run command prompt and navigate to the folder with the source code. In the command line type: 
+platformio run --target upload 
+
+If everything is ok you should be able to see that the led which is connected to D6 starts gloing.
