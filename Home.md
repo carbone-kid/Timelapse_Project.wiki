@@ -50,8 +50,8 @@ After everything wired together you need to install a software to WeMos D1 board
 1. Download the source coude for Timelapse project from this repository and unpack it somewhere.
 1. Enable WiFi spot on your mobile phone.
 1. Open the file timelapse.ino in your favorite code editor and find these two lines of code:
-`const char *SSID     = "phone_wifi_spot_name";
-const char *PASSWORD = "wifi_password";`
+    const char *SSID     = "phone_wifi_spot_name";
+    const char *PASSWORD = "wifi_password";
 Change the values to the name and password of your WiFi spot.
 1. Connect WeMos D1 to your computer using USB cable.
 1. Run command prompt and navigate to the folder with the source code. In the command line type: 
