@@ -2,6 +2,8 @@
 
 The Timelapse Project is the open source hardware and software project which is made to create dynamic time-lapse videos.
 
+https://youtu.be/LD37sa3E49U
+
 Using this instructions you should be able to make the device yourself. If after reading the instructions something remains unclear please ask, I will be happy to answer or correct this instructions.
 
 To make the device you would need:
