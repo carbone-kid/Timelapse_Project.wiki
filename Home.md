@@ -61,4 +61,4 @@ Change the values to the name and password of your WiFi spot.
 1. Now to control your devide from your phone you shold find out the IP address of your device. Open the WiFi spot settings on your phone and look for the IP address of the device that is connected to it.
 1. Open a web browser on your phone and type in the IP address you just found into the URL string.
 1. You should see the control page
-![The control page screenshot](https://github.com/carbone-kid/Timelapse_Project/blob/gh-pages/Screenshot_2016-08-22-08-34-28.png)
+![The control page screenshot](https://github.com/carbone-kid/Timelapse_Project/blob/gh-pages/Screenshot_2016-08-22-08-34-28_small.png)
