@@ -2,9 +2,9 @@
 
 The Timelapse Project is the open source hardware and software project which is made to create dynamic time-lapse videos.
 
-It alows you to specify the sequence of rotations and still shooting iterations. This is the example of timelapse which has been made by using this device: https://youtu.be/LD37sa3E49U
+It allows you to specify the sequence of commands. For example: rotate a camera to 30 degrees clockwise, then stay at that position for 10 minutes, then rotate a camera to 90 degrees counter clockwise. This sequence can be arbitrary length. This is the example of timelapse which has been made by using this device: https://youtu.be/LD37sa3E49U
 
-Using this instructions you should be able to make the device yourself. If after reading the instructions something remains unclear please ask, I will be happy to answer or correct this instructions.
+Using this instructions you should be able to make the device yourself. If after reading the instructions something remains unclear please ask, I will be happy to answer or correct these instructions.
 
 To make the device you would need:
 
@@ -20,7 +20,7 @@ To make the device you would need:
 1. Resistors to limit current which is going through leds
 1. If you buy the controller boards without pre soldered pins you would need soldering gun, solder and alcohol (or something else to clean the soldering parts). 
 
-All this stuff could be bought from Chinese web stores and delivered to you by post service.
+All this stuff can be bought from Chinese web stores and delivered to you by post service.
 
 ## Assembling hardware
 
