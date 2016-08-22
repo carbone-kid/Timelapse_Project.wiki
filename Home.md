@@ -62,3 +62,5 @@ Change the values to the name and password of your WiFi spot.
 1. Open a web browser on your phone and type in the IP address you just found into the URL string.
 1. You should see the control page
 ![The control page screenshot](https://github.com/carbone-kid/Timelapse_Project/blob/gh-pages/Screenshot_2016-08-22-08-34-28_small.png)
+1. Now you can controll the device from your phone.
+
