@@ -20,6 +20,8 @@ To make the device you would need:
 
 All this stuff could be bought from Chinese web stores and delivered to you by post service.
 
+## Assembling hardware
+
 Basically all you need to do to create a hardware part of the device is to connect pins using wires. In the WeMos board you will find a number of pins. Most of the pins are programmable and have a positive polarity. These are pins which are using in the project:
 
 - D7. - IR led for controlling the camera
@@ -44,6 +46,8 @@ Most probably the way of connecting stepper motor driver board will be very stra
 1. It should have 2 DC power supply inputs
 1. It should have 4 output contacts to be connected to the stepper motor.
 
+## Installing software
+
 After everything wired together you need to install a software to WeMos D1 board. 
 
 1. To do that Platformio should be installed to your computer. Install Platformio from the official cite. You will find the installation manual there. 
@@ -60,7 +64,17 @@ Change the values to the name and password of your WiFi spot.
 1. Then the led connected to D1 shold start glowing. If so WeMos D1 is successfully connected to your phones spot. 
 1. Now to control your devide from your phone you shold find out the IP address of your device. Open the WiFi spot settings on your phone and look for the IP address of the device that is connected to it.
 1. Open a web browser on your phone and type in the IP address you just found into the URL string.
-1. You should see the control page
+1. You should see this page.
 ![The control page screenshot](https://github.com/carbone-kid/Timelapse_Project/blob/gh-pages/Screenshot_2016-08-22-08-34-28_small.png)
 1. Now you can controll the device from your phone.
 
+## Control page description
+
+1. To be able to operate cameras of different manufacturers you need to pick your manufacturer in drop down list.
+1. Choose between normal mode and bulb mode. The normal mode is when the shutter speed settings is specifyed in the camera. Bulb mode is when the external device tells camera when to close the shutter. Use bulb mode if you need long exposure. Usually 1 second or more. To use bulb mode you should activate it in your camera. The bulb mode in my camera activates when I'm increasing the exposure to the maximum. Always use manual mode in your camera when shooting timelapses.
+1. Shooting rate is the delay between each shot. The minimal posible value depends on your camera. If the value will be too small your camera will not be able to shoot at that rate.
+1. Shutter open time is the exposure time in the bulb mode. Keep in mind that a camera might save photos much slower when the exposure is high. So usually you would want to make this value much smaller then the shooting rate value.
+1. Then you have `Add stay` and `Add move`. By pressing these buttons you are specifying the sequence of stand still iterations and rotation iterations which your device will be making.
+1. In the Stay iteration you are specifying how long the device will be staying still and shooting at that direction.
+1. In the Move iteration you are specifying the rotation direction, the rotation angle and how many steps the stepper motor will make before taking each picture.
+1. The `Go!` button sends your commands to the device and starts shooting. After that the device will not respond to you commands till it finishes the job. That is made to make sure there will be no time deviations between shots caused by the client-server communication.
