@@ -30,9 +30,9 @@ Basically all you need to do to create a hardware part of the device is to conne
 All leds should be connected to pins via resistor to limit current.
 To calculate a resistor value Ohm law could be used. Let's say we have a led and it can handle 20 mA current. Then:
 
-> by the Ohm law V = I * R
-> that means R = V / I
-> 3.5 / (20 / 1000) = 175 ohm
+* by the Ohm law `V = I * R`
+* that means `R = V / I`
+* `3.5 / (20 / 1000) = 175 ohm`
 
 It is not nessesary to use a resistor with the exact value. But the value should not be lower then calculated value because the lifetime of led will be reduced. And the value shold not be much higher because the led will be glowing dimmer.
 
