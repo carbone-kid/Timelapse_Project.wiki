@@ -56,5 +56,9 @@ Change the values to the name and password of your WiFi spot.
 1. Connect WeMos D1 to your computer using USB cable.
 1. Run command prompt and navigate to the folder with the source code. In the command line type: 
 `platformio run --target upload` 
-
-If everything went ok you should be able to see that the led which is connected to D6 starts gloing. That mean that the power is on and the software is working. Then the led connected to D1 shold start glowing. If so WeMos D1 is successfully connected to your phones spot. Now to control your devide from your phone you shold find out the IP address of your device.
+1. If everything went ok you should be able to see that the led which is connected to D6 starts gloing. That mean that the power is on and the software is working. 
+1. Then the led connected to D1 shold start glowing. If so WeMos D1 is successfully connected to your phones spot. 
+1. Now to control your devide from your phone you shold find out the IP address of your device. Open the WiFi spot settings on your phone and look for the IP address of the device that is connected to it.
+1. Open a web browser on your phone and type in the IP address you just found into the URL string.
+1. You should see the control page
+![The control page screenshot](https://github.com/carbone-kid/Timelapse_Project/blob/gh-pages/Screenshot_2016-08-22-08-34-28.png)
